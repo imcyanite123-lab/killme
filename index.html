@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>∅</title>
+<style>
+body{background:#020202;color:#00ff9d;font-family:ui-monospace,Consolas,monospace;margin:0;padding:40px}
+pre{white-space:pre-wrap;line-height:1.25}
+a{color:#00ff9d;text-decoration:none}
+.glitch{text-shadow:2px 0 #0ff,-2px 0 #f0f}
+</style>
+</head>
+<body>
+<pre class="glitch">
+██╗   ██╗██╗██████╗      ██████╗ 
+██║   ██║██║██╔══██╗    ██╔═████╗
+██║   ██║██║██║  ██║    ██║██╔██║
+╚██╗ ██╔╝██║██║  ██║    ████╔╝██║
+ ╚████╔╝ ██║██████╔╝    ╚██████╔╝
+  ╚═══╝  ╚═╝╚═════╝      ╚═════╝ 
+
+SIGNAL LOCKED.
+NO MANUAL.
+NO HINT.
+</pre>
+<!-- 6e6f7420616c6c20646f6f72732061726520646f6f7273 -->
+<div id="seed" data-x="bm9kZV8yYzE3NDNhMzkxLmh0bWw="></div>
+<script>
+const dust = ["dead_sectors/void_01.txt","dead_sectors/void_02.txt","dead_sectors/void_03.txt"];
+console.log("noise:", dust[Math.floor(Math.random()*dust.length)]);
+console.log("∴", atob(document.getElementById("seed").dataset.x));
+</script>
+</body>
+</html>
